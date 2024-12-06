@@ -20,6 +20,31 @@ wget https://raw.githubusercontent.com/RandallAnjie/EmbyController/refs/heads/ma
 2. 下载环境文件[example.env](example.env)并修改为`.env`，根据需要更新环境变量。
 3. 拉取 `ranjie/emby-controller:latest` 将.env文件映射到容器内的`/app/.env`。
 
+# Crontab定时任务/webhook回调任务配置
+
+## Crontab定时任务
+
+每天定时（推荐凌晨4点）访问: 【你的域名】/media/server/crontab?key=【此处填写你配置文件中的CRONTAB_KEY】
+
+如： https://randallanjie.com/media/server/crontab?key=123
+
+## webhook回调任务
+
+在emby后台通知界面新增通知，选择webhook
+![emby_config_notificiation.png](.img/emby_config_notificiation.png)
+
+URL填写:  【你的域名】/api/Media/webhook?key=【此处填写你配置文件中的CRONTAB_KEY】
+
+如：https://randallanjie.com/api/Media/webhook?key=123
+
+请求内容类型选择 `application/json`
+
+![emby_webhook_1.png](.img/emby_webhook_1.png)
+
+Events选中播放的全部
+
+![emby_webhook_2.png](.img/emby_webhook_2.png)
+
 # 配置文件说明
 
 配置文件：
