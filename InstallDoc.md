@@ -18,7 +18,7 @@ wget https://raw.githubusercontent.com/RandallAnjie/EmbyController/refs/heads/ma
 1. 下载、导入[数据库](demomedia_2024-12-03.zip)。
     - 默认用户名/密码：admin/A123456
 2. 下载环境文件[example.env](example.env)并修改为`.env`，根据需要更新环境变量。
-3. 拉取 `ranjie/emby-controller:latest` 将.env文件映射到容器内的`/app/.env`。
+3. 拉取 `ranjie/emby-controller:latest` 将.env文件映射到容器内的`/var/www/html/.env`。
 
 # Crontab定时任务/webhook回调任务配置
 
